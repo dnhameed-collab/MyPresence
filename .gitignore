@@ -1,0 +1,55 @@
+# ── Rahasia & konfigurasi lokal (JANGAN pernah di-commit) ──────────────────
+.env
+.env.*
+!.env.example
+/auth.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ── Dependensi (dipasang ulang dengan composer/npm) ────────────────────────
+/vendor
+/node_modules
+
+# ── Berkas hasil build / runtime ───────────────────────────────────────────
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/bootstrap/cache/*.php
+.phpunit.result.cache
+/.phpunit.cache
+*.log
+
+# ── Data lokal: database, dump, backup ─────────────────────────────────────
+/database/*.sqlite
+/database/*.sqlite-*
+/database/*.db
+*.sql
+*.sql.gz
+*.dump
+*.bak
+*.backup
+*.bundle
+/backups/
+/backup/
+
+# ── Paket rilis yang dibuat skrip deploy ───────────────────────────────────
+/mypresence-*.zip
+vendor-*.zip
+
+# ── Editor & sistem operasi ────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.phpactor.json
+_ide_helper.php
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+/.cursor
+Homestead.json
+Homestead.yaml
